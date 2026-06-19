@@ -36,15 +36,15 @@ neon_pay/
     ├── models/
     │   └── producto.dart                # Clase Producto y lista de productos
     ├── services/
-    │   └── pago_service.dart            # Lógica de guardado en Supabase / Firebase
+    │   └── pago_service.dart            # Lógica de guardado en Supabase
     ├── utils/
-    │   ├── neon_theme.dart              # Paleta de colores y ThemeData global
+    │   ├── neon_theme.dart              # Paleta de colores
     │   └── simulacion.dart             # Función simularPago()
     ├── widgets/
-    │   ├── neon_box.dart               # Contenedor con borde y resplandor neon
+    │   ├── neon_box.dart               # Contenedor con borde y resplandor
     │   ├── glow_text.dart              # Texto con efecto de luz
-    │   ├── neon_button.dart            # Botón animado con pulso de luz
-    │   └── neon_input.dart             # Campo de texto con borde neon
+    │   ├── neon_button.dart            # Botón animado
+    │   └── neon_input.dart             # Campo de texto
     └── pages/
         ├── productos_page.dart         # Pantalla 1 — catálogo
         ├── resumen_page.dart           # Pantalla 2 — resumen del pedido
