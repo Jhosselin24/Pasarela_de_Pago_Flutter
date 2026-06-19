@@ -1,0 +1,23 @@
+name: neon_pay
+description: Simulador de pagos con UI neon rosa - Taller Flutter
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Descomenta UNO ──────────────────────────────────────
+  supabase_flutter: 2.8.4
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
